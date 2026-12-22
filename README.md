@@ -1,6 +1,6 @@
 # 👋 Merhaba, Ben Mustafa Ümit Ceylan
 
-Marmara Üniversitesi **Bilgisayar Mühendisliği (İngilizce)** 2. sınıf öğrencisiyim. Veri bilimini teoriden pratiğe dökerek; **Machine Learning, Backend ve Veritabanı** entegrasyonuyla uçtan uca sistemler geliştirmeye odaklanıyorum.
+Marmara Üniversitesi **Bilgisayar Mühendisliği (İngilizce)** 3. sınıf öğrencisiyim. Veri bilimini teoriden pratiğe dökerek; **Machine Learning, Backend ve Veritabanı** entegrasyonuyla uçtan uca sistemler geliştirmeye odaklanıyorum.
 
 ### 🎓 Eğitim
 - **Marmara Üniversitesi** | Bilgisayar Mühendisliği (İngilizce) | 2023 - 2028 (Beklenen)
